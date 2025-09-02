@@ -1,0 +1,400 @@
+ATIVIDADE
+
+1.
+#include <stdio.h>
+
+int main() {
+
+    int A, B, mudar;
+
+    printf("Digite o valor de A: ");
+    scanf("%d", &A);
+    printf("Digite o valor de B: ");
+    scanf("%d", &B);
+
+    mudar = A;
+    A = B;
+    B = mudar;
+
+    printf("Valores trocados:\n");
+    printf("A = %d\n", A);
+    printf("B = %d\n", B);
+
+    return 0;
+}
+
+
+
+2.
+#include <stdio.h>
+
+int main() {
+    
+    float Celsius;
+    float Fahrenheit;
+
+    printf("Digite a temperatura em graus Celsius: ");
+    scanf("%f", &Celsius);
+
+    Fahrenheit = (9 * Celsius + 160) / 5;
+
+    printf("A temperatura em Fahrenheit é: %.2f\n", Fahrenheit);
+
+    return 0;
+}
+
+
+
+3.
+#include <stdio.h>
+
+int main() {
+
+    float cotacao_dolar;
+    float quantidade_dolar;
+    float valor_real;
+
+    printf("Digite a cotação do dólar: ");
+    scanf("%f", &cotacao_dolar);
+    printf("Digite a quantidade de dólares: ");
+    scanf("%f", &quantidade_dolar);
+
+    valor_real = cotacao_dolar * quantidade_dolar;
+
+    printf("O valor em reais é: R$ %.2f\n", valor_real);
+
+    return 0;
+}
+
+
+
+4.
+#include <stdio.h>
+
+int main() {
+
+    float valor_depositado;
+    float valor_com_rendimento;
+
+    printf("Digite o valor depositado: ");
+    scanf("%f", &valor_depositado);
+
+    valor_com_rendimento = valor_depositado * (1 + 0.007);
+
+    printf("O valor com rendimento após um mês é: R$ %.2f\n", valor_com_rendimento);
+
+    return 0;
+}
+
+
+
+5.
+#include <stdio.h>
+
+int main() {
+
+    float valor_compra;
+    float valor_prestacao;
+
+    printf("Digite o valor da compra: ");
+    scanf("%f", &valor_compra);
+
+    valor_prestacao = valor_compra / 5;
+
+    printf("O valor de cada prestação é: R$ %.2f\n", valor_prestacao);
+
+    return 0;
+}
+
+
+
+6.
+#include <stdio.h>
+
+int main() {
+
+    float preco_custo;
+    float percentual_acrescimo;
+    float preco_venda;
+
+    printf("Digite o preço de custo do produto: ");
+    scanf("%f", &preco_custo);
+    printf("Digite o percentual de acréscimo: ");
+    scanf("%f", &percentual_acrescimo);
+
+    preco_venda = preco_custo * (1 + percentual_acrescimo / 100);
+
+    printf("O preço de venda do produto é: R$ %.2f\n", preco_venda);
+
+    return 0;
+}
+
+
+
+7.
+#include <stdio.h>
+
+int main() {
+
+    float custo_fabrica;
+    float percentual_distribuidor;
+    float impostos;
+    float custo_consumidor;
+
+    printf("Digite o custo de fábrica do carro: ");
+    scanf("%f", &custo_fabrica);
+
+    percentual_distribuidor = 0.28;
+    impostos = 0.45;
+
+    custo_consumidor = custo_fabrica + (custo_fabrica * impostos) + ((custo_fabrica + (custo_fabrica * impostos)) * percentual_distribuidor);
+
+    printf("O custo ao consumidor do carro é: R$ %.2f\n", custo_consumidor);
+
+    return 0;
+}
+
+
+
+8.
+#include <stdio.h>
+
+int main() {
+
+    int num;
+
+    printf("Digite um número: ");
+    scanf("%d", &num);
+
+    if (num > 10) {
+        printf("O número digitado é maior que 10.\n");
+    }
+
+    return 0;
+}
+
+
+
+9.
+#include <stdio.h>
+
+int main() {
+
+    int num1;
+    int num2;
+
+    printf("Digite o primeiro número: ");
+    scanf("%d", &num1);
+    printf("Digite o segundo número: ");
+    scanf("%d", &num2);
+
+    if (num1 > num2) {
+        printf("O primeiro número %d é maior que o segundo número %d.\n", num1, num2);
+    } else {
+        printf("O segundo número %d é maior que o primeiro número %d.\n", num2, num1);
+    }
+
+    return 0;
+}
+
+
+
+10.
+#include <stdio.h>
+
+int main() {
+
+    int num;
+
+    printf("Digite um número: ");
+    scanf("%d", &num);
+
+    if (num >= 100 && num <= 200) {
+        printf("O número está entre 100 e 200.\n");
+    } else {
+        printf("O número não está entre 100 e 200.\n");
+    }
+
+    return 0;
+}
+
+
+
+11.
+#include <stdio.h>
+
+int main() {
+
+    char nome[50];
+    float nota1, nota2, nota3;
+    float media;
+
+    printf("Digite o nome do aluno: ");
+    scanf("%s", nome);
+    printf("Digite sua primeira nota: ");
+    scanf("%f", &nota1);
+    printf("Digite sua segunda nota: ");
+    scanf("%f", &nota2);
+    printf("Digite sua terceira nota: ");
+    scanf("%f", &nota3);
+
+    media = (nota1 + nota2 + nota3) / 3;
+
+    if (media >= 7) {
+        printf("O aluno %s foi APROVADO com média %.2f.\n", nome, media);
+    } else if (media <= 5) {
+        printf("O aluno %s foi REPROVADO com média %.2f.\n", nome, media);
+    } else {
+        printf("O aluno %s está em RECUPERAÇÃO com média %.2f.\n", nome, media);
+    }
+
+    return 0;
+}
+
+
+
+12.
+#include <stdio.h>
+
+int main() {
+    
+    int num1, num2;
+
+    printf("Digite o primeiro número: ");
+    scanf("%d", &num1);
+    printf("Digite o segundo número: ");
+    scanf("%d", &num2);
+
+    if (num1 == num2) 
+        printf("Os números são iguais.\n");
+     else 
+        printf("Os números são diferentes.\n");
+        
+        if (num1 > num2) 
+            printf("O primeiro número (%d) é maior que o segundo número (%d).\n", num1, num2);
+         else 
+            printf("O segundo número (%d) é maior que o primeiro número (%d).\n", num2, num1);
+        
+    
+
+    return 0;
+}
+
+
+
+13.
+#include <stdio.h>
+
+int main() {
+
+    int num;
+
+    printf("Digite um número de 1 a 5: ");
+    scanf("%d", &num);
+
+    switch (num) {
+        case 1:
+            printf("Um\n");
+            break;
+        case 2:
+            printf("Dois\n");
+            break;
+        case 3:
+            printf("Três\n");
+            break;
+        case 4:
+            printf("Quatro\n");
+            break;
+        case 5:
+            printf("Cinco\n");
+            break;
+        default:
+            printf("Número inválido.\n");
+    }
+
+    return 0;
+}
+
+
+
+14.
+#include <stdio.h>
+
+int main() {
+    
+    float valor_veiculo, desconto, valor_final;
+    char combustivel;
+
+    printf("Digite o valor do veículo (Digite 0 para encerrar): ");
+    scanf("%f", &valor_veiculo);
+
+    while (valor_veiculo != 0) {
+        printf("Digite o tipo de combustível (A para álcool, D para diesel, G para gasolina): ");
+        scanf(" %c", &combustivel);
+
+        switch (combustivel) {
+            case 'A':
+                desconto = 0.25 * valor_veiculo;
+                break;
+            case 'G':
+                desconto = 0.21 * valor_veiculo;
+                break;
+            case 'D':
+                desconto = 0.14 * valor_veiculo;
+                break;
+            default:
+                printf("Tipo de combustível inválido.\n");
+                continue;
+        }
+
+        valor_final = valor_veiculo - desconto;
+
+        printf("Desconto: R$ %.2f\n", desconto);
+        printf("Valor a ser pago pelo cliente: R$ %.2f\n", valor_final);
+
+        printf("\nDigite o valor do próximo veículo (0 para encerrar): ");
+        scanf("%f", &valor_veiculo);
+    }
+
+    return 0;
+}
+
+
+
+15.
+#include <stdio.h>
+ 
+int main()
+{
+    char nome[50];
+    int idade = 0;
+    char sexo;
+    float salarioFixo = 0;
+    float abono = 0;
+    float salarioLiquido = 0;
+
+    printf("Informe o nome do funcionario: \n");
+    scanf("%s", nome);
+    printf("Informe a idade do funcionario: \n");
+    scanf("%i", &idade);
+    printf("Informe o sexo do funcionario (M = masculino e F = feminino): \n");
+    scanf(" %c", &sexo);
+    printf("Informe o salario fixo do funcionario: \n");
+    scanf("%f", &salarioFixo);
+    if (sexo == 'M'){
+        if (idade >=30){
+        abono = 100.0;
+        }else{
+        abono = 50.0;
+        }
+    }else (sexo = 'F');
+      if (idade >=30){
+      abono = 200.0;
+      }else{
+      abono = 80.0;
+      }
+    salarioLiquido = salarioFixo*abono;
+    printf("\nO nome do funcionario é: %s\n",nome);
+    printf("O salario liquido é: %.2f",salarioLiquido);
+    return 0;
+}
